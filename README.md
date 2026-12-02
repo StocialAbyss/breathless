@@ -3,7 +3,6 @@
 **A 2D survival game about the dangers of smoking, vaping and K-pods.** You dodge smokers, vapers and K-pod users across a school canteen, and quiz questions on health effects and Singapore's vaping laws stand between you and the next difficulty level. It's built in Java on a custom game engine layered on top of libGDX.
 
 > Group project for INF1009 Object-Oriented Programming, Singapore Institute of Technology (Group 8).
-> 🎬 **[Watch the gameplay video](https://youtu.be/Q7kCYiHI61A)**
 
 ![Main menu](docs/screenshots/main-menu.png)
 
